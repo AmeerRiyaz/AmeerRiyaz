@@ -1,38 +1,35 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Ameer Riyaz - Senior Project Engineer, DevOps and Platform Engineering" />
+<img src="./banner.svg" width="100%" alt="Shaik Ameer Riyaz - Senior Project Engineer, DevOps and Platform Engineering" />
 
-<a href="https://github.com/AmeerRiyaz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&height=45&lines=terraform+apply+-auto-approve;kubectl+get+nodes+%28HA+cluster+ready%29;ansible-playbook+site.yml;argocd+app+sync+production;Architecting+apps+for+government+%26+enterprise" alt="Typing SVG" />
+<a href="https://portfolio-cui.pages.dev/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=45&lines=terraform+apply+-auto-approve;kubectl+get+nodes+%28HA+cluster+ready%29;ansible-playbook+site.yml;argocd+app+sync+production;Architecting+apps+for+government+%26+enterprise" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-Terraform-7B42BC?logo=terraform&logoColor=white&style=for-the-badge" alt="Terraform" />
-  <img src="https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white&style=for-the-badge" alt="AWS" />
-  <img src="https://img.shields.io/badge/-Ansible-EE0000?logo=ansible&logoColor=white&style=for-the-badge" alt="Ansible" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Helm-0F1689?logo=helm&logoColor=white&style=for-the-badge" alt="Helm" />
+  <a href="https://portfolio-cui.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-portfolio--cui.pages.dev-A78BFA?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
+  <a href="./Shaik_Ameer_Riyaz_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-7B42BC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" /></a>
+  <a href="https://www.linkedin.com/in/ameer-riyaz"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AmeerRiyaz&label=Profile+Views&color=7B42BC&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/AmeerRiyaz?label=Followers&style=for-the-badge&color=326CE5&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/Hyderabad,_India-7B42BC?logo=googlemaps&logoColor=white&style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Hyderabad,_India-7B42BC?logo=googlemaps&logoColor=white&style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/Experience-5%2B_years-326CE5?style=flat-square" alt="Experience" />
+  <img src="https://img.shields.io/badge/CKAD-Certified-326CE5?logo=kubernetes&logoColor=white&style=flat-square" alt="CKAD" />
+  <img src="https://img.shields.io/badge/Hyperledger-Fabric_%26_Besu-2F3134?logo=hyperledger&logoColor=white&style=flat-square" alt="Hyperledger" />
+  <img src="https://komarev.com/ghpvc/?username=AmeerRiyaz&label=Profile+Views&color=7B42BC&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/AmeerRiyaz?label=Followers&style=flat-square&color=326CE5&logo=github" alt="Followers" />
 </p>
 
 <p align="center">
-  <a href="#about"><img src="https://img.shields.io/badge/About-7B42BC?style=flat-square" alt="About" /></a>
-  <a href="#pipeline"><img src="https://img.shields.io/badge/Pipeline-326CE5?style=flat-square" alt="Pipeline" /></a>
-  <a href="#toolbox"><img src="https://img.shields.io/badge/Toolbox-7B42BC?style=flat-square" alt="Toolbox" /></a>
-  <a href="#journey"><img src="https://img.shields.io/badge/Journey-326CE5?style=flat-square" alt="Journey" /></a>
-  <a href="#certs"><img src="https://img.shields.io/badge/Certifications-7B42BC?style=flat-square" alt="Certifications" /></a>
-  <a href="#stats"><img src="https://img.shields.io/badge/Stats-326CE5?style=flat-square" alt="Stats" /></a>
-  <a href="#contact"><img src="https://img.shields.io/badge/Contact-7B42BC?style=flat-square" alt="Contact" /></a>
-</p>
-
-<p align="center">
-  <a href="./Shaik_Ameer_Riyaz_Resume.pdf"><img src="https://img.shields.io/badge/Download-Resume_PDF-7B42BC?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" /></a>
+  <a href="#about">About</a> ·
+  <a href="#pipeline">How I Ship</a> ·
+  <a href="#toolbox">Toolbox</a> ·
+  <a href="#work">Selected Work</a> ·
+  <a href="#journey">Journey</a> ·
+  <a href="#certs">Certifications</a> ·
+  <a href="#stats">Stats</a> ·
+  <a href="#contact">Contact</a>
 </p>
 
 </div>
@@ -42,26 +39,30 @@
 <h2 align="center"><a id="about"></a>⚙️ About Me</h2>
 
 <p align="center">
-I design, build and run distributed applications for government and enterprise clients at <b>C-DAC, Hyderabad</b>.<br/>
-I own solution architecture and design, build HA and standard Kubernetes clusters on AWS and on-premise,<br/>
-and automate everything with Terraform and Ansible. My domain specialty is <b>Hyperledger Fabric</b> and <b>Besu</b>.
+I'm <b>Shaik Ameer Riyaz</b>, a Senior Project Engineer at <b>C-DAC, Hyderabad</b>.<br/>
+I design, build and run distributed applications for government and enterprise clients.<br/>
+I own solution architecture, stand up HA and standard Kubernetes clusters on AWS and on-premise,<br/>
+and automate the whole stack with Terraform and Ansible. My domain specialty is <b>Hyperledger Fabric</b> and <b>Besu</b>.
 </p>
 
 ```hcl
 # profile.tf
 locals {
   engineer = {
-    name         = "Ameer Riyaz"
+    name         = "Shaik Ameer Riyaz"
     role         = "Senior Project Engineer @ C-DAC"
     location     = "Hyderabad, India"
     experience   = "5+ years"
     focus        = ["IaC", "Kubernetes HA", "CI/CD + GitOps", "Event-driven backends"]
     domain       = ["Hyperledger Fabric", "Hyperledger Besu"]
     certified    = ["CKAD", "Fabric Practitioner", "Besu Professional"]
+    portfolio    = "https://portfolio-cui.pages.dev/"
     open_to_chat = true
   }
 }
 ```
+
+**Ask me about:** Kubernetes HA design · GitOps with Argo CD · Terraform module design · permissioned and public-permissioned blockchain delivery (Fabric, Besu)
 
 ---
 
@@ -73,14 +74,12 @@ flowchart LR
     B --> C[Docker Image]
     C --> D[Helm Chart]
     D --> E[Argo CD]
-    E --> F[(Kubernetes: HA or standard)]
+    E --> F[("Kubernetes<br/>HA or standard")]
     G[Terraform] -.provisions.-> H[AWS / On-premise]
     I[Ansible] -.configures.-> H
     H --> F
     F --> J[Prometheus + Grafana]
 ```
-
-<h3 align="center">⚡ Live Pipeline</h3>
 
 <div align="center">
 
@@ -90,7 +89,7 @@ flowchart LR
 
 ---
 
-<h2 align="center"><a id="toolbox"></a>🧰 DevOps Toolbox</h2>
+<h2 align="center"><a id="toolbox"></a>🧰 Toolbox</h2>
 
 <div align="center">
 
@@ -122,15 +121,25 @@ flowchart LR
 
 ---
 
-<h2 align="center">🚀 What I Do</h2>
+<h2 align="center"><a id="work"></a>🚀 What I Do & Selected Work</h2>
 
 | Focus | Details |
 |---|---|
 | 🏛️ **Architecture & design** | Service boundaries, API contracts, data layers, Kubernetes topology and CI/CD workflows |
-| 🖥️ **Infrastructure** | HA and standard Kubernetes clusters and servers on AWS and on-premise with Terraform and Ansible |
+| 🖥️ **Infrastructure** | HA and standard Kubernetes clusters and servers on AWS and on-premise, provisioned with Terraform and configured with Ansible |
 | 🔄 **Delivery pipelines** | Helm-based releases, Argo CD GitOps and reusable Jenkins pipeline libraries |
-| 🔗 **Blockchain delivery** | 10+ production apps on Hyperledger Fabric and Besu: document verification, digital identity, e-voting, supply-chain audit |
 | 🎓 **Mentoring** | Design reviews and training on Kubernetes, Docker, Helm, Ansible and infrastructure automation |
+
+**🔗 Blockchain delivery: 10+ production apps on Hyperledger Fabric and Besu**
+
+| Application area | What it solves |
+|---|---|
+| 📄 **Document verification** | Tamper-proof issuance and verification of certificates and records |
+| 🪪 **Digital identity** | Verifiable credentials and identity management on-chain |
+| 🗳️ **E-voting** | Transparent, auditable voting workflows |
+| 📦 **Supply-chain audit** | End-to-end traceability and audit trails across parties |
+
+> More detail on projects and case studies is on my **[portfolio](https://portfolio-cui.pages.dev/)**.
 
 ---
 
@@ -147,7 +156,7 @@ timeline
 
 ---
 
-<h2 align="center"><a id="certs"></a>🏅 Certifications</h2>
+<h2 align="center"><a id="certs"></a>🏅 Certifications & Publication</h2>
 
 <p align="center">
   <a href="https://www.credly.com/badges/ebfce6d5-e235-4207-82f9-30904af68db5"><img src="https://img.shields.io/badge/CKAD-Certified_Kubernetes_Application_Developer-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge" alt="CKAD" /></a>
@@ -157,7 +166,7 @@ timeline
 
 <p align="center">
 📄 <b>Publication:</b> <a href="https://iaeme.com/Home/article_id/IJBT_03_02_002">Blockchain Based Digital Signature Certificate Management System</a><br/>
-🎓 <b>Education:</b> M.Tech in Software Engineering, BITS Pilani | B.Tech in ECE, Guru Nanak Institution Technical Campus
+🎓 <b>Education:</b> M.Tech in Software Engineering, BITS Pilani · B.Tech in ECE, Guru Nanak Institution Technical Campus
 </p>
 
 ---
@@ -165,29 +174,13 @@ timeline
 <h2 align="center"><a id="stats"></a>📈 GitHub Stats</h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AmeerRiyaz&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmeerRiyaz&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmeerRiyaz&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmeerRiyaz&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=AmeerRiyaz&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AmeerRiyaz&theme=radical&no-frame=true&row=1&column=7&margin-w=10" alt="GitHub trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmeerRiyaz&theme=react-dark&hide_border=true&area=true&color=A78BFA&line=7B42BC&point=ffffff" alt="Contribution graph" width="100%" />
-</p>
-
-<!-- <h3 align="center">🏙️ 3D Contribution Skyline</h3>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution skyline" />
-</p> -->
-
-<h3 align="center">🐍 Contribution Snake</h3>
 
 <p align="center">
 <picture>
@@ -202,9 +195,14 @@ timeline
 <h2 align="center"><a id="contact"></a>💬 Let's Connect</h2>
 
 <p align="center">
+  Open to conversations on platform engineering, GitOps, Kubernetes HA and enterprise blockchain.
+</p>
+
+<p align="center">
+  <a href="https://portfolio-cui.pages.dev/"><img src="https://img.shields.io/badge/-Portfolio-A78BFA?logo=cloudflarepages&logoColor=white&style=for-the-badge" alt="Portfolio" /></a>
   <a href="mailto:ameerriyaz25@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email" /></a>
-  <a href="https://in.linkedin.com/in/ameer-riyaz"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/AmeerRiyaz111"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge" alt="Twitter" /></a>
+  <a href="https://www.linkedin.com/in/ameer-riyaz"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/AmeerRiyaz111"><img src="https://img.shields.io/badge/-X-000000?logo=x&logoColor=white&style=for-the-badge" alt="X (Twitter)" /></a>
   <a href="./Shaik_Ameer_Riyaz_Resume.pdf"><img src="https://img.shields.io/badge/-Resume-7B42BC?logo=adobeacrobatreader&logoColor=white&style=for-the-badge" alt="Resume" /></a>
 </p>
 
